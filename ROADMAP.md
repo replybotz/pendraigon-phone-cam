@@ -4,6 +4,35 @@ Updated: December 1, 2026. Maintained scope: **Linux desktop + Android phones**.
 
 The first release is a basic controller. The longer-term direction is an open-source Linux camera studio. Items below describe priorities and research, **not shipped functionality or release-date commitments**. Priority order can change with testing, contributor capacity, and user feedback. The existing basic controller remains usable independently of later studio features.
 
+## Interface requirement — simple, calm and predictable
+
+Ease of use is a product requirement, including for neurodivergent users and people without technical experience. Adding studio capabilities must not turn the default screen into a wall of controls. People have different accessibility needs; validate the design with users rather than assuming one layout suits every diagnosis.
+
+### Default experience
+
+- A clear connection state, a prominent preview, Start/Stop, friendly camera selection when necessary, live Zoom and supported Camera light. Choose sensible supported defaults automatically; ask for a decision only when it matters.
+- Keep bitrate, FPS details, camera IDs, device paths, driver terminology and logs in Advanced or troubleshooting. The main flow should explain what to do in plain language, such as “Unlock your phone and approve this computer.”
+- Introduce future effects and scenes through optional, clearly named panels. Keep them closed until needed. The basic camera workflow must not require configuring a studio.
+- Show one actionable setup problem at a time, explain the next step, and preserve progress. Technical details remain available without being the first thing the user must interpret.
+
+### Interaction rules
+
+- Use visible text labels, consistent control placement, readable typography, adequate spacing and contrast. Never rely only on color or unexplained icons to communicate state.
+- Support keyboard navigation, visible focus and accessible control names. Do not make global keyboard shortcuts necessary for ordinary use.
+- Keep the interface stable while connecting or recording. Avoid unnecessary animation, flashing indicators, unsolicited sounds, auto-opening panels and repeated prompts. Respect reduced-motion preferences where supported.
+- Make live changes visibly distinct from changes requiring a restart. Explain an interruption before it happens, keep pending changes clear, and preserve the active stream until the user applies them.
+- Provide clear reset/undo behavior for adjustments and useful saved defaults. A user should be able to recover from an experiment without remembering technical values.
+- Use calm, factual, non-blaming error messages. Say what happened and how to recover; put raw errors behind Show details.
+- Explain permissions and administrator actions at the relevant step in ordinary language. Hide implementation detail, not consequences or important choices.
+
+### Release check
+
+Simplifying the current alpha is **Priority 0**, before exposing additional studio panels. The existing settings-heavy form is a prototype, not the design standard.
+
+Before a stable release, have first-time users—including neurodivergent volunteers and people without technical experience—attempt connection, framing, starting/stopping and a common recovery task without coaching. Obtain consent for any observations; no diagnosis disclosure is required. Record where people hesitate or become stuck and fix the flow. Review every later feature for additional steps, decisions and distractions in the basic workflow.
+
+Linux + Android is a deliberate product focus, not a temporary stage before Windows/macOS. Other products inform useful capabilities; their interface complexity and platform scope are not targets.
+
 ## Current baseline — 0.1 alpha
 
 Implemented: USB capture through scrcpy, phone/camera discovery, normal capture mode selection, live zoom steps and torch requests, capture rotation/mirroring, preferences, same-phone reconnect, setup guidance, a manual installer, and an x86-64 AppImage build.
