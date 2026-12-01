@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=PendrAIgon Phone Cam
+Comment=Android USB webcam with live camera controls
+Exec=pendraigon-phone-cam
+Icon=pendraigon-phone-cam
+Terminal=false
+Categories=AudioVideo;Video;

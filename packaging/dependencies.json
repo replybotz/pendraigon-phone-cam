@@ -1,0 +1,36 @@
+{
+  "python": {
+    "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261201/cpython-3.12.16%2B20261201-x86_64-unknown-linux-gnu-install_only.tar.gz",
+    "filename": "python.tar.gz",
+    "sha256": "ed82eead6b80ced86c75b6c7ecaa204e2dc4cb5b780eea0475f68414595afe55"
+  },
+  "scrcpy": {
+    "url": "https://github.com/Genymobile/scrcpy/releases/download/v4.1/scrcpy-linux-x86_64-v4.1.tar.gz",
+    "filename": "scrcpy.tar.gz",
+    "sha256": "ad56ae8bfeedf41e824945c11dbf55fcb092b3e615b9b486f48a50e30d389635"
+  },
+  "appimagetool": {
+    "url": "https://github.com/AppImage/appimagetool/releases/download/continuous/appimagetool-x86_64.AppImage",
+    "filename": "appimagetool.AppImage",
+    "sha256": "e8c1169c4af66c3184d7ee110713d4be04befe671fa358e2c1591ee840553b03"
+  },
+  "wheels": [
+    {
+      "filename": "PyQt6-6.7.1-1-cp38-abi3-manylinux_2_28_x86_64.whl",
+      "sha256": "c2f202b7941aa74e5c7e1463a6f27d9131dbc1e6cabe85571d7364f5b3de7397"
+    },
+    {
+      "filename": "PyQt6_Qt6-6.7.3-py3-none-manylinux_2_28_x86_64.whl",
+      "sha256": "cb525fdd393332de60887953029276a44de480fce1d785251ae639580f5e7246"
+    },
+    {
+      "filename": "PyQt6_sip-13.8.0-cp312-cp312-manylinux_2_5_x86_64.manylinux1_x86_64.whl",
+      "sha256": "08dd81037a2864982ece2bf9891f3bf4558e247034e112993ea1a3fe239458cb"
+    }
+  ],
+  "runtime": {
+    "url": "https://github.com/AppImage/type2-runtime/releases/download/continuous/runtime-x86_64",
+    "filename": "runtime-x86_64",
+    "sha256": "617aa77314d57c8b8e4fae9c3f0b35af7b30d5529cb69e98f64f92510ed98a46"
+  }
+}

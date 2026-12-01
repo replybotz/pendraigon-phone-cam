@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+*.so
+*.AppImage
+settings.json
+phone-cam-build/
+dist/
