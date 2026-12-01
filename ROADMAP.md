@@ -2,6 +2,8 @@
 
 Updated: December 1, 2026. Maintained scope: **Linux desktop + Android phones**.
 
+Planning baseline: [PRD](docs/PRD.md) defines requirements; [project plan](docs/PROJECT_PLAN.md) defines delivery and evidence gates. Feature development is paused pending owner review. This roadmap describes direction, not approval to implement every item.
+
 The first release is a basic controller. The longer-term direction is an open-source Linux camera studio. Items below describe priorities and research, **not shipped functionality or release-date commitments**. Priority order can change with testing, contributor capacity, and user feedback. The existing basic controller remains usable independently of later studio features.
 
 ## Interface requirement — simple, calm and predictable

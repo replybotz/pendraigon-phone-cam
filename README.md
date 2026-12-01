@@ -6,6 +6,16 @@ Turn an Android phone into a Linux USB webcam with desktop controls for live zoo
 
 This is an independent project by Wolf Bishop, powered by existing open-source projects. It is not affiliated with Samsung, Google, scrcpy, or Camo.
 
+## Development planning
+
+Feature development is paused while the owner reviews the planning baseline:
+
+- [Product requirements (PRD)](docs/PRD.md): product scope, interface, functional requirements, security, reliability and acceptance targets.
+- [Project plan](docs/PROJECT_PLAN.md): work packages, dependencies, testing, risks, release gates and ownership.
+- [Roadmap](ROADMAP.md): longer-term direction and prioritized capability groups.
+
+These planning documents distinguish proposed targets from verified behavior. The existing alpha is not yet a premium-quality stable release. Next step: review and approve or revise the baseline before feature work resumes.
+
 ## Scope
 
 - Linux desktop (Wayland or X11); Android 12+ with USB debugging authorized.
